@@ -12,7 +12,7 @@ type Project = {
 const projects: Project[] = [
     {
         title: "SlipStash",
-        description: "An offline-first expense tracker for Android. Expenses and receipt photos save instantly on the phone, and a WorkManager pipeline syncs them to Firebase when a connection returns. Sync is idempotent, so retries never create duplicates. Firestore rules keep each user’s data private, and a monthly summary shows where the money goes. Users can delete one expense or all their data from inside the app.",
+        description: "Now live on Google Play (South Africa): an offline-first expense tracker for Android. Expenses and receipt photos save instantly on the phone, and a WorkManager pipeline syncs them to Firebase when a connection returns. Sync is idempotent, so retries never create duplicates. Firestore rules keep each user's data private, and a monthly summary shows where the money goes. Users can delete one expense or all their data from inside the app.",
         technologies: [
             "Kotlin",
             "Jetpack Compose",
@@ -27,7 +27,7 @@ const projects: Project[] = [
         
         ],
         githubUrl: "https://github.com/OddzMint-Net/SlipStash",
-        playStoreUrl: "https://play.google.com/store/apps/details?id=com.odwa.slipstash&hl=en",
+        playStoreUrl: "https://play.google.com/store/apps/details?id=com.oddzmint.slipstash&hl=en",
         images: ["/projects/add_expense.jpg", "/projects/summary_expense.jpg", "/projects/delete_expense.jpg"],
     },
     {
