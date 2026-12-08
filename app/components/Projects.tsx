@@ -24,8 +24,10 @@ const projects: Project[] = [
             "Firebase Auth",
             "Cloud Firestore",
             "Coroutines & Flow",
+        
         ],
         githubUrl: "https://github.com/OddzMint-Net/SlipStash",
+        playStoreUrl: "https://play.google.com/store/apps/details?id=com.odwa.slipstash&hl=en",
         images: ["/projects/add_expense.jpg", "/projects/summary_expense.jpg", "/projects/delete_expense.jpg"],
     },
     {
